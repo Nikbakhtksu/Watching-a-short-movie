@@ -1,7 +1,10 @@
 <script>
-    const urls = [
-      'https://run.pavlovia.org/yamhiroki/pre-cc-es-online/',
-      'https://run.pavlovia.org/yamhiroki/es-shaping-online/'
-    ];
-    location.href = urls[Math.random() < 0.5 ? 0 : 1];
-  </script>
+const urls = [
+  'https://run.pavlovia.org/yamhiroki/pre-cc-es-online/',
+  'https://run.pavlovia.org/yamhiroki/es-shaping-online/'
+];
+
+const url = urls[Math.random() < 0.5 ? 0 : 1];
+
+location.replace(url + window.location.search);
+</script>
